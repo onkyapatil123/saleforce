@@ -1,0 +1,43 @@
+<apex:page controller="EmailController" lightningStylesheets="true">
+
+    <h1 style="color:blue">
+        Email Notification System
+    </h1>
+
+    <apex:form id="form">
+
+        <apex:pageBlock title="Send Email Notification">
+
+            <apex:pageBlockSection columns="1">
+
+                <apex:inputText
+                    value="{!recipientEmail}"
+                    label="Recipient Email"/>
+
+                <apex:inputText
+                    value="{!emailSubject}"
+                    label="Subject"/>
+
+                <apex:inputTextarea
+                    value="{!emailBody}"
+                    label="Message Body"
+                    rows="5"/>
+
+                <apex:commandButton
+                    value="Send Email"
+                    action="{!sendEmail}"
+                    reRender="form"/>
+
+            </apex:pageBlockSection>
+
+        </apex:pageBlock>
+
+        <apex:pageBlock>
+            <h3 style="color:red">
+                {!msg}
+            </h3>
+        </apex:pageBlock>
+
+    </apex:form>
+
+</apex:page>

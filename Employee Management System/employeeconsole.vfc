@@ -1,0 +1,13 @@
+EmployeeManagement.addEmployee(
+    101,
+    'Harshad Kavade',
+    'harshad@gmail.com',
+    Date.newInstance(2004, 5, 10),
+    'Computer'
+);
+
+EmployeeManagement.viewEmployees();
+
+EmployeeManagement.updateEmployee(101, 'IT');
+
+EmployeeManagement.deleteEmployee(101);

@@ -1,0 +1,13 @@
+BankAccountSystem.addCustomer(
+    101,
+    'Harshad Kavade',
+    'harshad@gmail.com',
+    Date.newInstance(2004, 5, 10),
+    'Finance'
+);
+
+BankAccountSystem.viewCustomers();
+
+BankAccountSystem.updateCustomer(101, 'Accounts');
+
+BankAccountSystem.deleteCustomer(101);

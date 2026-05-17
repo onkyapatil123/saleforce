@@ -1,0 +1,5 @@
+EmailNotification.sendEmailWithAttachment(
+    'yourgmail@gmail.com',
+    'Salesforce Email Notification',
+    'Hello, this email is sent from Salesforce Apex with attachment.'
+);
